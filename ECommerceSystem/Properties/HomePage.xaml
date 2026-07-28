@@ -1,0 +1,50 @@
+﻿<Page x:Class="ECommerceSystem.Properties.HomePage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ECommerceSystem.Properties"
+        mc:Ignorable="d"
+        Title="HomePage" Height="450" Width="800" Background="White">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition Height="86.808"></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Label Content="Product id :" FontSize="17" Grid.Column="2" Grid.ColumnSpan="2" Margin="123,10,10,77" Grid.RowSpan="2"></Label>
+        <TextBox x:Name="txtID" Margin="99,10,36,44" Grid.ColumnSpan="2" Grid.Column="3" IsReadOnly="True"></TextBox>
+
+        <TextBox x:Name="txtSearch" Margin="10,10,125,44" Grid.ColumnSpan="2" />
+        <Button Content="Search" Click="searchclick" Margin="22,11,16,43" Grid.Column="1"></Button>
+        <Button Content="Remove" Click="removeclick" Margin="0,11,38,43" Grid.Column="2"></Button>
+        <Button Content="View details" Click="Viewdetailsclick" Margin="0,11,35,44" Grid.Column="5"/>
+        <DataGrid x:Name="dgproducts" AutoGenerateColumns="False" SelectionChanged="dgproducts_selection" Grid.ColumnSpan="6" Margin="4,10,0,0" Grid.RowSpan="3" Grid.Row="2">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Productid" Binding="{Binding Id }" />
+                <DataGridTextColumn Header="Name" Binding="{Binding Name }" />
+                <DataGridTextColumn Header="Price" Binding="{Binding Price }" />
+                <DataGridTextColumn Header="Category" Binding="{Binding Category }" />
+                <DataGridTextColumn Header="Quantity" Binding="{Binding Quantity }" />
+                <DataGridTextColumn Header="Description" Binding="{Binding Description }" />
+
+
+
+            </DataGrid.Columns>
+        </DataGrid>
+
+    </Grid>
+</Page>

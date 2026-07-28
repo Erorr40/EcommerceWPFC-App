@@ -1,0 +1,19 @@
+﻿<Page x:Class="ECommerceSystem.Properties.Guest"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ECommerceSystem.Properties"
+        mc:Ignorable="d"
+        Title="Guest" Height="450" Width="800" Background="White">
+
+    <Grid>
+        <Label Content="Guest Page" FontSize="30" FontWeight="Bold" Margin="311,85,-311,-85"></Label>
+
+
+        <Button Content="Create an account" FontSize="19" Margin="293,207,304,174" Click="createaccount"></Button>
+        <Button Content="I'am customer" FontSize="19" Margin="293,276,304,106" Click="loginclick"></Button>
+        <Image Height="100" Width="100" Source="/Properties/3f9470b34a8e3f526dbdb022f9f19cf7.jpg" Margin="206,63,494,271"/>
+
+    </Grid>
+</Page>
